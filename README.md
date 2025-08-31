@@ -22,4 +22,4 @@ To get started with this project, follow these steps:
 
 1. **Clone the Repository**: 
    ```bash
-   git clone https://github.com/yourusername/Bank_Loan_Report.git
+   git clone https://github.com/varsha-kh/Bank_Loan_Report.git
